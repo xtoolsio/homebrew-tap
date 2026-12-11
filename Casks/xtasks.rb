@@ -6,25 +6,25 @@ cask "xtasks" do
     end
   end
 
-  version "0.5.0"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      sha256 "f83fbc5981df076f058a6df637880aa75b74cdd74db2aea18e0e57a518053e2c"
+      sha256 "d8dfa7a7b098eaa0c8dbd04ed690a2ff7e852085d7bc5d8e32149293ca65916a"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xtasks/v#{version}/xtasks_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b455d9f571b193729ccdc1ae5ecf6ee504ca01cf5f5e77facb496391a5705cb9"
+      sha256 "d1bcab423db3bee254e9ac1808772173ae0876d860ddda5afd4e8ca5cf18f551"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xtasks/v#{version}/xtasks_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "255cee2980a9082fe04164af0695073e0262bb4cefd1777db7277d51fc91a891"
+      sha256 "f1a7591d700e2dacc2629fd189e1d6f7416da0206d8a83d978eb85b4f636340b"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xtasks/v#{version}/xtasks_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3822fa2b3d0eb803732b0c839c7c7b40378b5d8b40e5c2e5eeb47d73e491d75f"
+      sha256 "9073357f05d51d19b4e7011d93332e8c93c74002c2052b5418036aaa45bc9ca1"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xtasks/v#{version}/xtasks_#{version}_linux_amd64.tar.gz"
     end
   end
